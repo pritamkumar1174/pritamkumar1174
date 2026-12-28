@@ -1,4 +1,4 @@
-! [logo] (https://github.com/pritamkumar1174/pritamkumar1174/blob/main/image.png?raw=true)
+! [logo] (https://github.com/pritamkumar1174/pritamkumar1174/blob/main/image.png)
 
 <h1 align="center">Hi 👋, I'm Pritam Kumar</h1>
 <h3 align="center">MCA Student | AI & Data Science Enthusiast | Aspiring AI/ML Engineer 🚀</h3>
